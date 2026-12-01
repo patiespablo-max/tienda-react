@@ -26,6 +26,17 @@ export function CartProvider({ children }) {
     setCart((carritoActual) => carritoActual.filter((item) => item.id !== id))
   }
 
+  const agregarEliminarElemento = (id) => {
+  setCart((prevCart) =>
+    prevCart
+      .map((item) =>
+        item.id === id
+          ? { ...item, cantidad: item.cantidad - 1 }
+          : item
+      )
+      .filter((item) => item.cantidad > 0)
+  )
+}
   const clearCart = () => setCart([])
 
   // Valores calculados: no se guardan en el estado, se recalculan solos
@@ -34,7 +45,7 @@ export function CartProvider({ children }) {
 
   return (
     <CartContext.Provider
-      value={{ cart, addToCart, removeFromCart, clearCart, totalItems, totalPrecio }}
+      value={{ cart, addToCart, removeFromCart, agregarEliminarElemento,clearCart, totalItems, totalPrecio }}
     >
       {children}
     </CartContext.Provider>
