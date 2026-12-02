@@ -3,14 +3,14 @@ import { getAnalytics } from "firebase/analytics";
 import { getFirestore } from "firebase/firestore";
 // Comentarios.
 const firebaseConfig = {
-apiKey: "AISyCelxxNBGFzW9Rb4yCdLjBMs2MDMVaXyalYU",
-authDomain: "react-c9743.firebaseapp.com",
-projectId: "react-c9743",
-storageBucket: "react-c9743.firebasestorage.app",
-messagingSenderId: "933655766258",
-appId: "1:933655766258:web:e18886a2cfeb7de0913ca7",
-measurementId: "G-9PRRX78S4R"
+  apiKey: "AIzaSyCDvz0fjvtakeU8C84wfCJudr2T2-Ds4Og",
+  authDomain: "opticapablo-40cd5.firebaseapp.com",
+  projectId: "opticapablo-40cd5",
+  storageBucket: "opticapablo-40cd5.firebasestorage.app",
+  messagingSenderId: "686575306856",
+  appId: "1:686575306856:web:c556e32600a2bc61d553dd"
 };
+
 const app = initializeApp(firebaseConfig);
 // Si agregaste Analytics verás esto además.
 const analytics = getAnalytics(app);

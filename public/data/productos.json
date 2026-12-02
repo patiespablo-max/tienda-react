@@ -2,7 +2,7 @@
   {
     "id": 1,
     "nombre": "RAY-BAN AVIATOR 3025L L0205",
-    "categoria": "Anteojos Sol",
+    "categoria": "Anteojos Recetados",
     "precio": 1250000,
     "stock": 5,
     "descripcion": "El modelo de Aviador es comodo, estetico y liviano",
@@ -11,10 +11,41 @@
   {
     "id": 2,
     "nombre": "vulk pretend sblk g15 pol",
-    "categoria": "Anteojos Sol",
+    "categoria": "Anteojos de sol",
+    "precio": 680000,
+    "stock": 10,
+    "descripcion": "PantallAnteojosa AMOLED de 6.5 pulgadas, 128 GB de almacenamiento y cámara principal de 50 MP.",
+    "imagen": "/imagenes/vulkpretend.jpg"
+  }
+  
+,
+
+  {
+    "id": 3,
+    "nombre": "BARCELONA-CRYSTAL-ARMADO",
+    "categoria": "Anteojos recetados",
+    "precio": 1250000,
+    "stock": 5,
+    "descripcion": "El modelo de Aviador es comodo, estetico y liviano",
+    "imagen": "/imagenes/BARCELONA-CRYSTAL-ARMADO.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "armazon-infinit-tulum-carey",
+    "categoria": "Anteojos recetados",
     "precio": 680000,
     "stock": 10,
     "descripcion": "Pantalla AMOLED de 6.5 pulgadas, 128 GB de almacenamiento y cámara principal de 50 MP.",
-    "imagen": "/imagenes/vulkpretend.jpg"
+    "imagen": "/imagenes/armazon-infinit-tulum-carey.jpg"
+  }
+  ,
+    {
+    "id": 5,
+    "nombre": "VULK",
+    "categoria": "Anteojos recetados",
+    "precio": 680000,
+    "stock": 10,
+    "descripcion": "Pantalla AMOLED de 6.5 pulgadas, 128 GB de almacenamiento y cámara principal de 50 MP.",
+    "imagen": "/imagenes/VULK.jpg"
   }
 ]
