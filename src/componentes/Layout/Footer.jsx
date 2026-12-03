@@ -1,10 +1,20 @@
-const equipo  = [
-    {id: 1 , nombre : 'Ana Lopez' , rol : 'Fundadora'},
-    {id: 2 , nombre : 'Pedro Sanches' , rol : 'Vendedor'},
-    {id: 3 , nombre : 'Joaquin Perez' , rol : 'Encargaro'}
+import { getFirestore,collection,getDocs } from "firebase/firestore";
+import {db } from '../../firebase/config';
+import React,{useState,useEffect}from "react";
 
-]
-function Footer() {
+const Equipo = () => {
+    const[equipo,setEquipos] = useState([]);
+useEffect(() => {
+    const equipoDb = collection(db, "equipo");
+    getDocs(equipoDb)
+        .then((resp) => {
+            console.log("Cantidad de docs:", resp.size);
+            resp.docs.forEach(d => console.log(d.id, d.data()));
+            setEquipos(resp.docs.map((doc) => ({ ...doc.data(), id: doc.id })));
+        })
+        .catch((err) => console.error("Error Firestore:", err));
+}, []);
+        
   return (
     <footer className = "footer">
         <div className="fotter-empresa">
@@ -17,10 +27,10 @@ function Footer() {
         <div className="footer-equipo">
             <h3>Nuestro Equipo</h3>
             <div className="equipo-tarjetas">
-                     {equipo.map((persona) => (
-                    <article key={persona.id} className="tarjeta-persona">
-                        <h4>{persona.nombre}</h4>
-                        <p>{persona.rol}</p>
+                     {equipo.map((prod) => (
+                    <article key={prod.id} className="tarjeta-persona">
+                        <h4>{prod.nombre}</h4>
+                        <p>{prod.rol}</p>
                     </article>
                 ))}
             </div>
@@ -29,4 +39,4 @@ function Footer() {
   )
 }
 
-export default Footer
+export default Equipo

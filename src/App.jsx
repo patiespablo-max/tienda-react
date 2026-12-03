@@ -25,6 +25,7 @@ function App() {
           <Route path="/producto/:id" element={<ItemDetailContainer />} />
           <Route path="/carrito" element={<CarritoLista />} />
           <Route path="*" element={<NotFound />} />
+          <Route path="/productos/:id" element={<ProductoDetalle/>} />
         </Route>
       </Routes>
     </BrowserRouter>
