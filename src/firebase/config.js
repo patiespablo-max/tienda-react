@@ -1,6 +1,8 @@
 import { initializeApp } from "firebase/app";
 import { getAnalytics } from "firebase/analytics";
 import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
+
 // Comentarios.
 const firebaseConfig = {
   apiKey: "AIzaSyCDvz0fjvtakeU8C84wfCJudr2T2-Ds4Og",
@@ -14,4 +16,5 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 // Si agregaste Analytics verás esto además.
 const analytics = getAnalytics(app);
-export const db = getFirestore(app)
+export const db = getFirestore(app);
+export const auth = getAuth(app); 

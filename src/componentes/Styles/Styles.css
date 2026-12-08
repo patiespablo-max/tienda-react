@@ -78,13 +78,25 @@ img {
   position: sticky;
   top: 0;
   z-index: 10;
+  background-color: var(--oscuro);
+}
+
+.promo-bar {
+  background-color: var(--acento);
+  color: var(--oscuro);
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+}
+
+.header-main {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
   padding: 0.9rem 1.5rem;
-  background-color: var(--oscuro);
 }
 
 .logo {
@@ -790,3 +802,275 @@ img {
     padding: 20px;
   }
 }
+
+
+
+
+.alta-producto {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #222;
+}
+
+.alta-encabezado {
+  margin-bottom: 30px;
+}
+
+.alta-encabezado h1 {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.alta-encabezado p {
+  color: #777;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.alta-formulario {
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 30px;
+}
+
+.alta-formulario h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.alta-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.alta-grupo label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.alta-grupo input,
+.alta-grupo select,
+.alta-grupo textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.alta-grupo input:focus,
+.alta-grupo select:focus,
+.alta-grupo textarea:focus {
+  border-color: #333;
+}
+
+.alta-grupo textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.alta-grupo small {
+  color: #888;
+  font-size: 11px;
+}
+
+.alta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 20px;
+}
+
+.alta-separador {
+  height: 1px;
+  background: #eee;
+  margin: 25px 0;
+}
+
+.alta-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.alta-acciones button {
+  padding: 12px 22px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.alta-cancelar {
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.alta-guardar {
+  background: #1b1b1b;
+  border: 1px solid #1b1b1b;
+  color: white;
+}
+
+.alta-guardar:hover {
+  background: #444;
+}
+
+.alta-guardar:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.alta-exito {
+  color: #16803c;
+  background: #edf8f0;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.alta-error {
+  color: #b42318;
+  background: #fff0ef;
+  padding: 12px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .alta-producto {
+    padding: 12px;
+    margin: 20px auto;
+  }
+
+  .alta-formulario {
+    padding: 18px;
+  }
+
+  .alta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .alta-acciones {
+    flex-direction: column;
+  }
+
+  .alta-acciones button {
+    width: 100%;
+  }
+}
+.navbar-lista button {
+  background: none;
+  border: none;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.form-login {
+    width: 100%;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 35px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-login h2 {
+    text-align: center;
+    color: #234a70;
+    margin-bottom: 10px;
+}
+
+.form-login input {
+    padding: 13px 15px;
+    border: 1px solid #dce3eb;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-login input:focus {
+    border-color: #3979ad;
+    box-shadow: 0 0 0 3px rgba(57, 121, 173, 0.12);
+}
+
+.form-login button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #234a70;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.form-login button:hover:not(:disabled) {
+    background: #32658f;
+    transform: translateY(-2px);
+}
+
+.form-login button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.login-register {
+    text-align: center;
+    font-size: 14px;
+    color: #68778a;
+}
+
+.login-register a {
+    color: #234a70;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+.login-error {
+    color: #d93025;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* .header {
+  position: sticky;   
+  top: 0;             
+  z-index: 100;       
+  background: #fff;   
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); 
+}
+
+/* Franja de promociones */
+/* .promo-bar {
+  background: #111;       
+  color: #fff;            
+  text-align: center;
+  font-size: 0.8rem;     
+  padding: 0.4rem 1rem;   
+  letter-spacing: 0.03em; 
+} */
+
+/* .header-main {
+  display: flex;          
+  align-items: center;    
+  gap: 1.5rem;            
+  padding: 0.8rem 2rem;   
+  max-width: 1280px;      
+  margin: 0 auto;        
+}  */
