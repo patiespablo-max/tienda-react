@@ -14,30 +14,32 @@ import Perfil from './componentes/Paginas/Perfil.jsx'
 import ProtectedRoute from './componentes/ProtectedRoute.jsx'    
 function App() {
   return (
-    <CartProvider>
-      <BrowserRouter>
-        <Routes>
-          <Route element={<Layout />}>
-            {/* Rutas públicas */}
-            <Route path="/" element={<Home />} />
-            <Route path="/productos" element={<Productos mensaje="Productos Destacados" />} />
-            <Route path="/destacados" element={<Productos mensaje="Todos los Productos" />} />
-            <Route path="/producto/:id" element={<ItemDetailContainer />} />
-            <Route path="/productos/:id" element={<ProductoDetalle />} />
-            <Route path="/carrito" element={<CarritoLista />} />
-            <Route path="/login" element={<Login />} />
-            <Route path="/registro" element={<Register />} />
+   <CartProvider>
+  <BrowserRouter>
+    <Routes>
+      <Route element={<Layout />}>
+        {/* Rutas públicas */}
+        <Route path="/" element={<Home />} />
+        <Route path="/productos" element={<Productos mensaje="Productos Destacados" />} />
+        <Route path="/destacados" element={<Productos mensaje="Todos los Productos" />} />
+        <Route path="/producto/:id" element={<ItemDetailContainer />} />
+        <Route path="/productos/:id" element={<ProductoDetalle />} />
+        <Route path="/carrito" element={<CarritoLista />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/registro" element={<Register />} />
 
-            {/* Rutas protegidas: solo con usuario logueado */}
-            <Route element={<ProtectedRoute />}>
-              <Route path="/admin/productos/nuevo" element={<AltaProducto />} />
-              <Route path="/perfil" element={<Perfil />} />
-            </Route>
-            <Route path="*" element={<NotFound />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </CartProvider>
+        {/* Rutas protegidas: solo con usuario logueado */}
+        <Route element={<ProtectedRoute />}>
+          <Route path="/admin/productos/nuevo" element={<AltaProducto />} />
+          <Route path="/admin/productos/editar/:id" element={<AltaProducto />} />   {/* 👈 nueva */}
+          <Route path="/perfil" element={<Perfil />} />
+        </Route>
+
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  </BrowserRouter>
+</CartProvider>
   )
 }
 

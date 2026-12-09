@@ -5,6 +5,7 @@ import { AuthProvider } from './componentes/Context/AuthContext.jsx'
 import './componentes/Styles/Styles.css'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import './componentes/Styles/Styles.css'
+import 'bootstrap-icons/font/bootstrap-icons.css'
 createRoot(document.getElementById('root')).render(
  <StrictMode>
       <AuthProvider>
